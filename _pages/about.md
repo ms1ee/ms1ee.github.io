@@ -65,9 +65,9 @@ You can reach me at **[minseoklee@sogang.ac.kr](mailto:minseoklee@sogang.ac.kr)*
 <div class="news">
   <table class="table table-sm table-borderless">
     <tr>
-      <th scope="row">Nov. 2026</th>
+      <th scope="row">Dec. 2026</th>
       <td>
-        Our paper, RareRank, has been accepted to IEEE Access!
+        Our paper, RareRank, is published in IEEE Access!
       </td>
     </tr>
     <tr>
@@ -106,7 +106,7 @@ You can reach me at **[minseoklee@sogang.ac.kr](mailto:minseoklee@sogang.ac.kr)*
     <li>
       <strong>M. Lee</strong>, S. Kim, and J. Choi.
       "RareRank: Frequency-Based Seed Queue Minimization for Rank-Aware Seed Scheduling in Grey-Box Fuzzing."
-      IEEE Access, 2026 (to appear).
+      IEEE Access, 2026.
       [<a href="https://github.com/infosec-sogang/RareRank-artifact">artifact</a>]
     </li>
     <li>
