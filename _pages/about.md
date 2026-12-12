@@ -107,6 +107,7 @@ You can reach me at **[minseoklee@sogang.ac.kr](mailto:minseoklee@sogang.ac.kr)*
       <strong>M. Lee</strong>, S. Kim, and J. Choi.
       "RareRank: Frequency-Based Seed Queue Minimization for Rank-Aware Seed Scheduling in Grey-Box Fuzzing."
       IEEE Access, 2026.
+      [<a href="{{ '/assets/pdf/rarerank.pdf' | relative_url }}">paper</a>]
       [<a href="https://github.com/infosec-sogang/RareRank-artifact">artifact</a>]
     </li>
     <li>
